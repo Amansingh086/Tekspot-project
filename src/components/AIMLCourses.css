@@ -1,0 +1,130 @@
+/* SECTION WRAPPER */
+.aiml-section {
+  padding: 50px 20px;
+  background: #f8fbff;
+  text-align: center;
+}
+
+/* HEADER AREA */
+.aiml-tag {
+  display: inline-block;
+  background: #e8efff;
+  color: #3056ff;
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.aiml-title {
+  font-size: 34px;
+  font-weight: 800;
+  color: #061e3f;
+  margin: 10px 0;
+}
+
+.aiml-subtitle {
+  color: #555;
+  margin-bottom: 40px;
+  font-size: 17px;
+}
+
+/* VIEW ALL COURSES */
+.aiml-view-btn {
+  float: right;
+  margin-top: -70px;
+  margin-right: 10px;
+  padding: 10px 24px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #cfd8ff;
+  color: #061e3f;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.aiml-view-btn:hover {
+  background: #e8efff;
+}
+
+/* GRID */
+.aiml-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1800px;
+  margin: auto;
+}
+
+/* CARD */
+.aiml-card {
+  background: rgb(153, 148, 148);
+  padding: 28px;
+  border-radius: 16px;
+  text-align: left;
+  border: 1px solid #edf1ff;
+  transition: 0.3s ease;
+  height: 100%;
+  position: relative;
+}
+
+.aiml-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Highlight card with blue top border */
+.aiml-card.highlight {
+  border-top: 5px solid #4d6bff;
+}
+
+/* ICON */
+.aiml-icon {
+  width: 48px;
+  margin-bottom: 20px;
+  background: #eef2ff;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+/* TEXT */
+.aiml-card-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #061e3f;
+  margin-bottom: 10px;
+}
+
+.aiml-card-desc {
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* Learn More Link */
+.aiml-learn-more {
+  color: #061e3f;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.3s;
+}
+
+.aiml-learn-more:hover {
+  color: #3056ff;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .aiml-view-btn {
+    float: none;
+    margin: 0 auto 20px;
+    display: inline-block;
+  }
+
+  .aiml-title {
+    font-size: 26px;
+  }
+}

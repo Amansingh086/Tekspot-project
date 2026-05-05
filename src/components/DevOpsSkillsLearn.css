@@ -1,0 +1,117 @@
+.devopsSkills-wrapper {
+  width: 100%;
+  background: #ffffff;
+  padding: 90px 20px;
+}
+
+.devopsSkills-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.devopsSkills-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.devopsSkills-header h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.devopsSkills-header p {
+  font-size: 15px;
+  color: #6b7280;
+}
+
+/* GRID */
+.devopsSkills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.devopsSkills-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 36px 24px;
+  text-align: center;
+  background: #ffffff;
+  transition: transform 0.3s ease;
+}
+
+.devopsSkills-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ICON */
+.devopsSkills-icon {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 18px;
+}
+
+.devopsSkills-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke: #22c55e;
+  stroke-width: 1.8;
+  fill: none;
+}
+
+/* TEXT */
+.devopsSkills-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .devopsSkills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .devopsSkills-wrapper {
+    padding: 70px 16px;
+  }
+
+  .devopsSkills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .devopsSkills-header h2 {
+    font-size: 26px;
+  }
+}
+/* HOVER EFFECT – GREEN CARD */
+.devopsSkills-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 36px 24px;
+  text-align: center;
+  background: #ffffff;
+  transition: all 0.35s ease;
+}
+
+/* ON HOVER */
+.devopsSkills-card:hover {
+  background: #22c55e;
+  transform: translateY(-6px);
+}
+
+/* CHANGE TEXT & ICON COLOR ON HOVER */
+.devopsSkills-card:hover h3 {
+  color: #ffffff;
+}
+
+.devopsSkills-card:hover .devopsSkills-icon svg {
+  stroke: #ffffff;
+}
+

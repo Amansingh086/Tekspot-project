@@ -1,0 +1,119 @@
+/* ===============================
+   REAL-TIME PROJECTS SECTION
+================================ */
+.rtProjects-wrapper {
+  width: 100%;
+  background: #ffffff;
+  padding: 90px 20px;
+  box-sizing: border-box;
+}
+
+.rtProjects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* HEADER */
+.rtProjects-header h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 14px;
+}
+
+.rtProjects-header p {
+  font-size: 15px;
+  color: #6b7280;
+  max-width: 720px;
+  margin: 0 auto 60px;
+  line-height: 1.6;
+}
+
+/* GRID */
+.rtProjects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  justify-items: center;
+}
+
+/* CARD */
+.rtProjects-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 36px 28px;
+  max-width: 360px;
+  min-height: 210px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* BOTTOM ROW CENTERING */
+.rtProjects-bottom {
+  grid-column: span 1;
+}
+
+/* HOVER */
+.rtProjects-card:hover {
+  background: #22c55e;
+  transform: translateY(-8px);
+}
+
+.rtProjects-card:hover h3,
+.rtProjects-card:hover p {
+  color: #ffffff;
+}
+
+/* TEXT */
+.rtProjects-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+  line-height: 1.4;
+  transition: color 0.35s ease;
+}
+
+.rtProjects-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4b5563;
+  transition: color 0.35s ease;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .rtProjects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rtProjects-header h2 {
+    font-size: 30px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .rtProjects-wrapper {
+    padding: 70px 16px;
+  }
+
+  .rtProjects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rtProjects-header h2 {
+    font-size: 26px;
+  }
+
+  .rtProjects-card {
+    max-width: 100%;
+  }
+}

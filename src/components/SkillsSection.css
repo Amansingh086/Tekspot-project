@@ -1,0 +1,97 @@
+/* =========================
+   SECTION
+========================= */
+.skills-section {
+  width: 100%;
+  padding: 80px 20px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.skills-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.skills-subtitle {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 50px;
+}
+
+/* =========================
+   GRID
+========================= */
+.skills-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+/* =========================
+   CARD
+========================= */
+.skill-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 34px 20px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.skill-card p {
+  font-size: 15px;
+  font-weight: 500;
+  color: #0f172a;
+  line-height: 1.5;
+}
+
+/* =========================
+   ICON FIX (VISIBLE)
+
+
+/* =========================
+   HOVER EFFECT
+========================= */
+.skill-card:hover {
+  background: #22c55e;
+  transform: translateY(-6px);
+}
+
+.skill-card:hover p {
+  color: #ffffff;
+}
+
+.skill-card:hover .icon {
+  border-color: #ffffff;
+}
+
+.skill-card:hover .icon::after {
+  background: #ffffff;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 992px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .skills-title {
+    font-size: 28px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+

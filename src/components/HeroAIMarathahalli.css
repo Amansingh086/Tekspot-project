@@ -1,0 +1,125 @@
+/* Background Gradient */
+.ai-hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 90px 100px;
+  background: radial-gradient(circle at bottom left, #4c1f93 0%, #0a1a3d 60%);
+  color: white;
+  min-height: 100vh;
+  gap: 40px;
+  font-family: "Inter", sans-serif;
+}
+
+/* LEFT SECTION */
+.ai-left {
+  max-width: 50%;
+}
+
+/* Badge */
+.ai-badge {
+  display: inline-block;
+  background: #1b2d59;
+  padding: 8px 22px;
+  border-radius: 40px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* Main Title */
+.ai-title {
+  font-size: 56px;
+  line-height: 1.2;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.ai-title span {
+  color: #b682ff;
+}
+
+/* Subtitle */
+.ai-subtext {
+  font-size: 20px;
+  line-height: 1.6;
+  opacity: 0.95;
+  margin-bottom: 40px;
+}
+
+/* Enroll Button */
+.ai-enroll-btn {
+  background: #2563eb;
+  border: none;
+  color: white;
+  padding: 16px 40px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.ai-enroll-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Features Row */
+.ai-features {
+  margin-top: 25px;
+  display: flex;
+  gap: 30px;
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* RIGHT SECTION */
+.ai-right {
+  text-align: center;
+}
+
+/* Image Card */
+.ai-image-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 60px;
+  border-radius: 30px;
+  backdrop-filter: blur(8px);
+}
+
+.ai-main-image {
+  width: 370px;
+}
+
+/* Students Count */
+.ai-students {
+  margin-top: 20px;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .ai-hero-section {
+    flex-direction: column;
+    padding: 60px 30px;
+    text-align: center;
+  }
+
+  .ai-left, 
+  .ai-right {
+    max-width: 100%;
+  }
+
+  .ai-title {
+    font-size: 42px;
+  }
+
+  .ai-main-image {
+    width: 300px;
+  }
+
+  .ai-features {
+    justify-content: center;
+  }
+}

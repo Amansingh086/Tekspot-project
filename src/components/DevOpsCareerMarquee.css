@@ -1,0 +1,102 @@
+/* ===============================
+   CAREER MARQUEE SECTION
+================================ */
+.careerMarquee-wrapper {
+  width: 100%;
+  background: linear-gradient(135deg, #021a36, #04284d);
+  padding: 50px 20px;
+  overflow: hidden;
+  
+}
+
+.careerMarquee-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  text-align: center;
+  margin-left:150px;
+  margin-right: 80px;
+
+  
+}
+
+/* HEADER */
+.careerMarquee-container h2 {
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 14px;
+  
+}
+
+.careerMarquee-container p {
+  color: #cbd5e1;
+  font-size: 15px;
+  margin-bottom: 50px;
+  
+  
+}
+
+/* MARQUEE TRACK */
+.careerMarquee-track {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+
+  
+}
+
+/* MOVING ROW */
+.careerMarquee-move {
+  display: flex;
+  gap: 50px;
+  width: max-content;
+  animation: careerScroll 18s linear infinite;
+}
+
+/* PILL */
+.careerMarquee-pill {
+  padding: 14px 28px;
+  border-radius: 999px;
+  border: 2px solid #22c55e;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: transparent;
+}
+
+/* ANIMATION */
+@keyframes careerScroll {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 1024px) {
+  .careerMarquee-container h2 {
+    font-size: 28px;
+  }
+
+  .careerMarquee-pill {
+    font-size: 14px;
+    padding: 12px 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .careerMarquee-container h2 {
+    font-size: 24px;
+  }
+
+.careerMarquee-move {
+  animation-direction: reverse;
+}
+
+}

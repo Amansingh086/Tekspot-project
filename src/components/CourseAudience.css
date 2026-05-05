@@ -1,0 +1,152 @@
+.course-audience {
+  padding: 80px 20px;
+  background: #ffffff;
+}
+
+.audience-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 60px;
+}
+
+/* LEFT */
+.audience-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.audience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px 60px;
+}
+
+.audience-item h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 14px 0 6px;
+}
+
+.audience-item p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.audience-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+}
+
+.audience-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* RIGHT FORM */
+.audience-right {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.audience-right h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.audience-right h3 span {
+  color: #22c55e;
+}
+
+.audience-form input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  font-size: 14px;
+}
+/* Wrapper */
+.audience-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 5px;
+  cursor: pointer;
+  margin-right: 160px;
+}
+
+/* Checkbox input */
+.audience-checkbox-input {
+  margin-top: 5px;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #22c55e; /* green */
+}
+
+/* Text content */
+.audience-checkbox-text {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Links */
+.audience-checkbox-link {
+  color: #22c55e;
+  font-weight: 600;
+  text-decoration: none;
+  margin-left: 4px;
+}
+
+.audience-checkbox-link:hover {
+  text-decoration: underline;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .audience-checkbox-text {
+    font-size: 12px;
+  }
+}
+
+
+.audience-form button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #22c55e, #84cc16);
+  border: none;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .audience-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .audience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .audience-title {
+    font-size: 28px;
+  }
+}

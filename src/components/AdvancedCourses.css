@@ -1,0 +1,163 @@
+/* MAIN SECTION */
+.advancedSection {
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  background-color:hsl(258, 84%, 88%);
+}
+
+.cardsContainer {
+  width: 100%;
+  max-width: 1300px;
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* CARD */
+.courseCard {
+  width: 380px;
+  background: hsl(258, 84%, 88%);;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.courseCard:hover {
+  transform: translateY(-8px);
+}
+
+/* TOP IMAGE SECTION */
+.cardTop {
+  padding: 25px;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  height: 230px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  backdrop-filter: brightness(0.7);
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.companyLabel {
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+/* COMPANY NAMES */
+.companyNames {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 5px;
+}
+
+.companyText {
+  color: #4AB3FF;
+  font-weight: 600;
+  font-size: 15px;
+  background: rgba(255,255,255,0.15);
+  padding: 3px 8px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.companyText:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+/* BOTTOM SECTION */
+.cardBottom {
+  padding: 20px;
+}
+
+.info {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.info span {
+  font-weight: 700;
+}
+
+/* BUTTONS */
+.detailsBtn,
+.launchBtn {
+  width: 130px;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.detailsBtn {
+  background: #18c043;
+  color: white;
+}
+
+.detailsBtn:hover {
+  background: #0f9b37;
+}
+
+.launchBtn {
+  background: #d6d6d6;
+  color: #0f9b37;
+}
+
+.launchBtn:hover {
+  background: #bfbfbf;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .courseCard {
+    width: 92%;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 22px;
+  }
+  .companyText {
+    font-size: 13px;
+  }
+}
+@media (max-width: 1024px) {
+  .courseCard {
+    width: 50%;
+    
+  }
+}
+@media (max-width: 1366px) {
+  .courseCard {
+    width: 50%;
+    
+  }
+}
+@media (max-width: 414px) {
+  .courseCard {
+    width: 92%;
+  }
+}
+@media (max-width: 540px) {
+  .courseCard {
+    width: 92%;
+  }
+}
+

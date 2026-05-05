@@ -1,0 +1,116 @@
+/* ===============================
+   DEVOPS BENEFITS SECTION
+================================ */
+.devopsBenefits-wrap {
+  width: 100%;
+  background: linear-gradient(135deg, #021a36, #04284d);
+  padding: 90px 20px;
+  box-sizing: border-box;
+}
+
+.devopsBenefits-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* HEADER */
+.devopsBenefits-header h2 {
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.devopsBenefits-header p {
+  color: #cbd5e1;
+  font-size: 15px;
+  margin-bottom: 60px;
+}
+
+/* GRID */
+.devopsBenefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  justify-items: center;
+}
+
+/* CARD */
+.devopsBenefits-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 40px 28px;
+  max-width: 360px;
+  min-height: 240px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+/* BOTTOM ROW CENTERING */
+.bottom-card {
+  grid-column: span 1;
+}
+
+/* HOVER EFFECT */
+.devopsBenefits-card:hover {
+  background: #22c55e;
+  transform: translateY(-8px);
+}
+
+.devopsBenefits-card:hover h3,
+.devopsBenefits-card:hover p,
+.devopsBenefits-card:hover .devopsBenefits-icon {
+  color: #ffffff;
+}
+
+/* ICON */
+.devopsBenefits-icon {
+  font-size: 30px;
+  color: #22c55e;
+  margin-bottom: 18px;
+  transition: color 0.35s ease;
+}
+
+/* TEXT */
+.devopsBenefits-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+  transition: color 0.35s ease;
+}
+
+.devopsBenefits-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4b5563;
+  transition: color 0.35s ease;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .devopsBenefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .devopsBenefits-header h2 {
+    font-size: 26px;
+  }
+
+  .devopsBenefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .devopsBenefits-card {
+    max-width: 100%;
+  }
+}

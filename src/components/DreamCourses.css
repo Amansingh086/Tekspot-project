@@ -1,0 +1,140 @@
+/* MAIN WRAPPER */
+.dream-section {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  background-color:hsl(258, 84%, 88%);
+}
+
+.dream-wrapper {
+  max-width: 1300px;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* CARD STYLE */
+.dream-card {
+  width: 380px;
+  background: hsl(258, 84%, 88%);;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s ease-in-out;
+}
+
+.dream-card:hover {
+  transform: translateY(-8px);
+}
+
+/* TOP SECTION */
+.dream-card-top {
+  height: 230px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.dream-subtitle {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.dream-title {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.dream-company-header {
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+/* COMPANY TEXT AS RED LABELS */
+.dream-company-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.dream-company-text {
+  color: #ff4d4d;
+  background: rgba(255, 90, 90, 0.15);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.dream-company-text:hover {
+  background: rgba(255, 90, 90, 0.35);
+}
+
+/* BOTTOM SECTION */
+.dream-bottom {
+  padding: 22px;
+}
+
+.dream-info {
+  font-size: 15px;
+  margin: 6px 0;
+}
+
+.dream-info span {
+  font-weight: 700;
+}
+
+/* BUTTON */
+.dream-btn {
+  margin-top: 12px;
+  width: 160px;
+  padding: 10px;
+  background: #d6ffd6;
+  color: #008000;
+  font-weight: 700;
+  border: 2px solid #33cc66;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dream-btn:hover {
+  background: #b5ffb5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .dream-card {
+    width: 50%;
+  }
+}
+
+@media (max-width: 480px) {
+  .dream-title {
+    font-size: 22px;
+  }
+
+  .dream-company-text {
+    font-size: 13px;
+  }
+}
+@media (max-width: 1024px) {
+  .dream-card {
+    width: 50%;
+  }
+}
+@media (max-width: 1366px) {
+  .dream-card {
+    width: 50%;
+  }
+}
+@media (max-width: 540px) {
+  .dream-card {
+    width: 80%;
+  }
+}

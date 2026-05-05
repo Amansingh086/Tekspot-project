@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* SECTION */
+.ai-benefits {
+  background: linear-gradient(180deg, #001f3f, #001733);
+  padding: 90px 20px;
+  color: white;
+}
+
+/* CONTAINER */
+.ai-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+/* HEADER */
+.ai-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.ai-subtitle {
+  font-size: 16px;
+  opacity: 0.85;
+  margin-bottom: 60px;
+}
+
+/* GRID */
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.ai-card {
+  background: #ffffff;
+  color: #111;
+  padding: 35px 28px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+.ai-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.ai-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* ICON */
+.ai-icon {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #1dbf73;
+}
+
+.ai-icon.white {
+  color: white;
+}
+
+/* ACTIVE CENTER CARD */
+.ai-card-active {
+  background: white;
+  color: black;
+}
+
+.ai-card-active p {
+  color: black;
+}
+
+/* HOVER EFFECT */
+.ai-card:hover {
+  background: linear-gradient(135deg, #1dbf73, #7cff00);
+  color: white;
+  transform: translateY(-6px);
+}
+
+.ai-card:hover p {
+  color: #f0f0f0;
+}
+
+.ai-card:hover .ai-icon {
+  color: white;
+  
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .ai-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .ai-title {
+    font-size: 26px;
+  }
+
+  .ai-grid {
+    grid-template-columns: 1fr;
+  }
+}

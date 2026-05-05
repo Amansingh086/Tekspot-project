@@ -1,0 +1,164 @@
+/* MAIN FOOTER */
+.footer {
+  background: #032044; /* Exact dark navy blue */
+  color: white;
+  padding: 70px 60px 20px 60px;
+  font-family: "Inter", sans-serif;
+}
+
+/* TOP SECTION LAYOUT */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  flex-wrap: nowrap;
+}
+
+.footer-left {
+  width: 33%;
+}
+
+.footer-middle {
+  width: 33%;
+}
+
+.footer-right {
+  width: 33%;
+}
+
+/* LOGO */
+.footer-logo {
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 18px;
+  letter-spacing: 0.5px;
+}
+
+.edu {
+  color: #1fd58a; /* Green color */
+}
+
+/* DESCRIPTION TEXT */
+.footer-text {
+  font-size: 16px;
+  line-height: 1.7;
+  opacity: 0.9;
+  margin-bottom: 28px;
+}
+
+/* FOLLOW US */
+.follow-title {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.social-icon svg {
+  background: white;
+  border-radius: 50%;
+  padding: 8px;
+  width: 42px;
+  height: 42px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.social-icon svg:hover {
+  transform: scale(1.09);
+}
+
+/* MIDDLE & RIGHT TEXT */
+.footer-middle h3,
+.footer-right h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  font-size: 15px;
+  line-height: 1.8;
+  opacity: 0.92;
+}
+
+.phone {
+  color: #1fd58a;
+  font-weight: 600;
+}
+
+.email {
+  color: #1fd58a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* BOTTOM FOOTER */
+.footer-bottom {
+  margin-top: 50px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 18px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* LINKS */
+.footer-links {
+  display: flex;
+  gap: 32px;
+}
+
+.footer-links a {
+  font-size: 14px;
+  text-decoration: none;
+  color: white;
+  opacity: 0.9;
+}
+
+.footer-links a:hover {
+  color: #1fd58a;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+  .footer-top {
+    flex-wrap: wrap;
+  }
+
+  .footer-left, .footer-middle, .footer-right {
+    width: 100%;
+  }
+
+  .footer {
+    padding: 60px 30px 20px 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-logo {
+    font-size: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-links {
+    gap: 18px;
+  }
+}

@@ -1,0 +1,151 @@
+/* SECTION WRAPPER */
+.courses-section {
+  text-align: center;
+  padding: 70px 40px;
+}
+
+/* MAIN HEADING */
+.main-heading {
+  font-size: 36px;
+  font-weight: 800;
+  color: #0c2340;
+  line-height: 1.3;
+  margin: 5px 0;
+}
+
+/* SUBTEXT */
+.sub-heading {
+  font-size: 20px;
+  color: #555;
+  margin-top: 10px;
+  margin-bottom: 50px;
+}
+
+/* CARDS WRAPPER */
+.courses-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* SINGLE CARD */
+.course-card {
+  width: 260px;
+  padding: 30px 20px;
+  border: 2px solid #22c55e;
+  border-radius: 18px;
+  text-align: center;
+  transition: 0.3s ease;
+  cursor: pointer;
+  background: white;
+}
+
+/* HOVER EFFECT */
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  border-color: #16a34a;
+}
+
+/* ICON */
+.course-icon img {
+  width: 45px;
+  height: 45px;
+  padding: 10px;
+  background: linear-gradient(135deg, #16c265, #6ded4f);
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+/* CARD TITLE */
+.course-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+/* SALARY */
+.course-salary {
+  color: #666;
+  font-size: 15px;
+}
+
+/* =============================
+   RESPONSIVE (TABLETS)
+============================= */
+@media (max-width: 1024px) {
+  .main-heading {
+    font-size: 32px;
+  }
+   .course-card {
+    width: 100%;
+    padding: 25px;
+  }
+}
+
+/* =============================
+   RESPONSIVE (MOBILE)
+============================= */
+@media (max-width: 768px) {
+  .courses-container {
+    gap: 25px;
+  }
+
+  .course-card {
+    width: 90%;
+  }
+}
+
+/* =============================
+   SMALL MOBILE
+============================= */
+@media (max-width: 480px) {
+  .main-heading {
+    font-size: 26px;
+  }
+
+  .sub-heading {
+    font-size: 16px;
+  }
+
+  .course-card {
+    width: 100%;
+    padding: 25px;
+  }
+}
+@keyframes slideFadeDown {
+  0% { opacity: 0; transform: translateY(-30px); }
+  60% { opacity: 1; transform: translateY(10px); }
+  100% { transform: translateY(0); }
+}
+
+.animate-heading {
+  animation: slideFadeDown 1.1s ease-out forwards;
+}
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-subheading {
+  animation: fadeInUp 1s ease-out forwards;
+  animation-delay: 0.2s;
+}
+@keyframes bounceIn {
+  0% { opacity: 0; transform: scale(0.6) translateY(40px); }
+  60% { opacity: 1; transform: scale(1.08) translateY(-8px); }
+  80% { transform: scale(0.95) translateY(4px); }
+  100% { transform: scale(1) translateY(0); }
+}
+
+.animate-card {
+  animation: bounceIn 1s ease-out forwards;
+}
+.course-card:nth-child(1) { animation-delay: 0.2s; }
+.course-card:nth-child(2) { animation-delay: 0.35s; }
+.course-card:nth-child(3) { animation-delay: 0.5s; }
+.course-card:nth-child(4) { animation-delay: 0.65s; }
+

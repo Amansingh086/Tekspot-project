@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* SECTION */
+.outcomes-section {
+  width: 100%;
+  padding: 90px 20px;
+  background: #ffffff;
+}
+
+/* CONTAINER */
+.outcomes-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+/* LEFT */
+.outcomes-left {
+  flex: 1;
+}
+
+.outcomes-badge {
+  display: inline-block;
+  background: #e9fbf1;
+  color: #1dbf73;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.outcomes-title {
+  font-size: 38px;
+  font-weight: 700;
+  color: #0a2540;
+  margin-bottom: 14px;
+}
+
+.outcomes-subtitle {
+  font-size: 16px;
+  color: #5f6c7b;
+}
+
+/* RIGHT */
+.outcomes-right {
+  flex: 1;
+}
+
+.outcomes-right ul {
+  list-style: none;
+}
+
+.outcomes-right li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  font-size: 16px;
+  color: #0a2540;
+  margin-bottom: 26px;
+  line-height: 1.6;
+}
+
+/* CHECK ICON */
+.check {
+  min-width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #e9fbf1;
+  color: #1dbf73;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .outcomes-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .outcomes-title {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .outcomes-title {
+    font-size: 26px;
+  }
+
+  .outcomes-right li {
+    font-size: 15px;
+  }
+}

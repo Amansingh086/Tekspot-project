@@ -1,0 +1,194 @@
+/* MAIN SECTION */
+.ccPrime-section {
+  padding: 80px 40px;
+  background: hsl(258, 84%, 88%);
+  text-align: center;
+}
+
+/* HEADING */
+.ccPrime-heading {
+  font-size: 58px;
+  font-weight: 900;
+  color: #191b1f;
+}
+
+.ccPrime-subheading {
+  font-size: 40px;
+  color: #444;
+  margin-bottom: 10px;
+  margin-top: -5px;
+}
+
+/* CARDS GRID */
+.ccPrime-cards {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+/* CARD */
+.ccPrime-card {
+  width: 400px;
+  background: hsl(258, 84%, 88%);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.12);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+/* HOVER EFFECT */
+.ccPrime-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* CARD TOP SECTION */
+.ccPrime-cardTop {
+  padding: 28px;
+  color: white;
+  text-align: left;
+  background-size: cover;
+  background-position: center;
+  backdrop-filter: brightness(0.4);
+}
+
+.ccPrime-subtitle {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.ccPrime-title {
+  font-size: 28px;
+  font-weight: 800;
+  margin-top: 5px;
+}
+
+.ccPrime-companiesTitle {
+  margin-top: 15px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.ccPrime-companies img {
+  width: 70px;
+  margin-right: 8px;
+  filter: brightness(0.9);
+}
+
+/* CARD BOTTOM */
+.ccPrime-cardBottom {
+  padding: 25px;
+  text-align: left;
+}
+
+.ccPrime-info {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #333;
+}
+
+.ccPrime-info span {
+  font-weight: 700;
+}
+
+/* BUTTON */
+.ccPrime-detailsBtn {
+  margin-top: 10px;
+  background: #1ec74a;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ccPrime-detailsBtn:hover {
+  background: #18a63c;
+}
+
+/* ============================
+   RESPONSIVE TABLETS
+============================ */
+@media (max-width: 1024px) {
+  .ccPrime-cards {
+    gap: 85px;
+    width: 90%;
+    
+  }
+}
+
+/* ============================
+   RESPONSIVE MOBILE
+============================ */
+@media (max-width: 768px) {
+  .ccPrime-heading {
+    font-size: 30px;
+  }
+
+  .ccPrime-subheading {
+    font-size: 18px;
+  }
+
+  .ccPrime-card {
+    width: 90%;
+  }
+}
+
+/* ============================
+   SMALL MOBILE
+============================ */
+@media (max-width: 480px) {
+  .ccPrime-title {
+    font-size: 24px;
+  }
+
+  .ccPrime-companies img {
+    width: 60px;
+  }
+
+  .ccPrime-card {
+    width: 100%;
+  }
+}
+
+/* ============================
+   ANIMATIONS
+============================ */
+@keyframes slideDownFade {
+  0% { opacity: 0; transform: translateY(-25px); }
+  60% { opacity: 1; transform: translateY(8px); }
+  100% { transform: translateY(0); }
+}
+
+.ccPrime-animate-heading {
+  animation: slideDownFade 1s ease-out forwards;
+}
+
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.ccPrime-animate-subheading {
+  animation: fadeUp 1s ease-out forwards;
+  animation-delay: 0.2s;
+}
+
+@keyframes cardBounce {
+  0% { opacity: 0; transform: scale(0.6) translateY(40px); }
+  60% { opacity: 1; transform: scale(1.1) translateY(-8px); }
+  80% { transform: scale(0.95) translateY(4px); }
+  100% { transform: scale(1) translateY(0); }
+}
+
+.ccPrime-animate-card {
+  animation: cardBounce 1s ease-out forwards;
+}
+
+.ccPrime-card:nth-child(1) { animation-delay: 0.3s; }
+.ccPrime-card:nth-child(2) { animation-delay: 0.45s; }
+.ccPrime-card:nth-child(3) { animation-delay: 0.6s; }
